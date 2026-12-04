@@ -94,7 +94,7 @@ msgstr[3] "عرض %s تحديثات جديدة"
 msgstr[4] "عرض %s تحديثاً جديداً"
 msgstr[5] "عرض %s تحديث جديد"
 
-#: includes/Plugin.php:145
+#: includes/Plugin.php:173
 msgid "Newsroom"
 msgstr "غرفة الأخبار"
 
@@ -184,7 +184,7 @@ msgstr "فترة البحث عن تحديثات جديدة (بالثواني)"
 msgid "Add an update"
 msgstr "إضافة تحديث"
 
-#: includes/Plugin.php:106
+#: includes/Plugin.php:107
 #: build/breaking-news/index.js:1
 #: build/read-also/index.js:1
 msgid "(no title)"

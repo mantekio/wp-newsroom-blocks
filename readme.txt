@@ -4,7 +4,7 @@ Tags: live blog, breaking news, news ticker, rtl, arabic
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.9.1
+Stable tag: 0.9.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -94,6 +94,10 @@ Every 30 seconds by default, and every 15 seconds at most. You can change it in 
 5. The live blog in the editor, with its Coverage settings.
 
 == Changelog ==
+
+= 0.9.2 =
+
+* The block editor now takes its translations from WordPress.org's language packs too, like the rest of the plugin, so a corrected translation reaches it without waiting for a new release.
 
 = 0.9.1 =
 

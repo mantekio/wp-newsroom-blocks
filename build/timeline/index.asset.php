@@ -5,5 +5,5 @@
 		'wp-blocks',
 		'wp-primitives'
 	),
-	'version' => 'e2a10c3a0d94383bceb2'
+	'version' => 'c7d621dff4bb391f4e3c'
 );
